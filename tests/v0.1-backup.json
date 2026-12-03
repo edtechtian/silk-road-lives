@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "era": "tang",
+  "characterId": "TANG-MERCHANT-01",
+  "started": true,
+  "sceneIndex": 3,
+  "phase": "consequence",
+  "status": {
+    "knowledge": 40,
+    "connections": 56,
+    "wellBeing": 67,
+    "influence": 31
+  },
+  "decisions": [
+    {
+      "eventId": "TANG-M01",
+      "choiceId": "A",
+      "before": {
+        "knowledge": 30,
+        "connections": 30,
+        "wellBeing": 65,
+        "influence": 25
+      },
+      "after": {
+        "knowledge": 38,
+        "connections": 33,
+        "wellBeing": 62,
+        "influence": 25
+      }
+    },
+    {
+      "eventId": "TANG-M02",
+      "choiceId": "C",
+      "before": {
+        "knowledge": 38,
+        "connections": 33,
+        "wellBeing": 62,
+        "influence": 25
+      },
+      "after": {
+        "knowledge": 38,
+        "connections": 37,
+        "wellBeing": 71,
+        "influence": 21
+      }
+    },
+    {
+      "eventId": "TANG-M03",
+      "choiceId": "B",
+      "before": {
+        "knowledge": 38,
+        "connections": 37,
+        "wellBeing": 71,
+        "influence": 21
+      },
+      "after": {
+        "knowledge": 38,
+        "connections": 46,
+        "wellBeing": 67,
+        "influence": 27
+      }
+    },
+    {
+      "eventId": "TANG-M04",
+      "choiceId": "C",
+      "before": {
+        "knowledge": 38,
+        "connections": 46,
+        "wellBeing": 67,
+        "influence": 27
+      },
+      "after": {
+        "knowledge": 40,
+        "connections": 56,
+        "wellBeing": 67,
+        "influence": 31
+      }
+    }
+  ],
+  "flags": [
+    "family",
+    "supplies",
+    "partner",
+    "interpreted"
+  ],
+  "people": [
+    "aunt",
+    "leader",
+    "intermediary"
+  ],
+  "drafts": {
+    "TANG-M01": "",
+    "TANG-M02": "",
+    "TANG-M03": "兼容测试：我记录了与伙伴的联系。",
+    "TANG-M04": "",
+    "TANG-M05": "",
+    "TANG-M06": ""
+  },
+  "reflections": {
+    "identity": "",
+    "connection": "",
+    "perspective": "",
+    "culture": "",
+    "change": "",
+    "evidence": ""
+  },
+  "notes": [],
+  "collected": [],
+  "comparison": "旧版本的比较记录",
+  "networkAnswer": "",
+  "objectNotes": {
+    "silk": "",
+    "glass": "旧版本的玻璃研究问题",
+    "spices": "",
+    "porcelain": ""
+  },
+  "archive": [
+    {
+      "characterId": "TANG-MERCHANT-01",
+      "era": "tang",
+      "status": {
+        "knowledge": 65,
+        "connections": 57,
+        "wellBeing": 44,
+        "influence": 36
+      },
+      "decisions": [
+        {
+          "eventId": "TANG-M01",
+          "choiceId": "A",
+          "before": {
+            "knowledge": 30,
+            "connections": 30,
+            "wellBeing": 65,
+            "influence": 25
+          },
+          "after": {
+            "knowledge": 38,
+            "connections": 33,
+            "wellBeing": 62,
+            "influence": 25
+          }
+        },
+        {
+          "eventId": "TANG-M02",
+          "choiceId": "A",
+          "before": {
+            "knowledge": 38,
+            "connections": 33,
+            "wellBeing": 62,
+            "influence": 25
+          },
+          "after": {
+            "knowledge": 43,
+            "connections": 33,
+            "wellBeing": 58,
+            "influence": 31
+          }
+        },
+        {
+          "eventId": "TANG-M03",
+          "choiceId": "A",
+          "before": {
+            "knowledge": 43,
+            "connections": 33,
+            "wellBeing": 58,
+            "influence": 31
+          },
+          "after": {
+            "knowledge": 52,
+            "connections": 36,
+            "wellBeing": 58,
+            "influence": 28
+          }
+        },
+        {
+          "eventId": "TANG-M04",
+          "choiceId": "A",
+          "before": {
+            "knowledge": 52,
+            "connections": 36,
+            "wellBeing": 58,
+            "influence": 28
+          },
+          "after": {
+            "knowledge": 60,
+            "connections": 43,
+            "wellBeing": 54,
+            "influence": 28
+          }
+        },
+        {
+          "eventId": "TANG-M05",
+          "choiceId": "A",
+          "before": {
+            "knowledge": 60,
+            "connections": 43,
+            "wellBeing": 54,
+            "influence": 28
+          },
+          "after": {
+            "knowledge": 65,
+            "connections": 52,
+            "wellBeing": 50,
+            "influence": 28
+          }
+        },
+        {
+          "eventId": "TANG-M06",
+          "choiceId": "A",
+          "before": {
+            "knowledge": 65,
+            "connections": 52,
+            "wellBeing": 50,
+            "influence": 28
+          },
+          "after": {
+            "knowledge": 65,
+            "connections": 57,
+            "wellBeing": 44,
+            "influence": 36
+          }
+        }
+      ],
+      "people": [
+        "aunt",
+        "intermediary",
+        "interpreter",
+        "farmer"
+      ],
+      "drafts": {
+        "TANG-M01": "",
+        "TANG-M02": "",
+        "TANG-M03": "",
+        "TANG-M04": "",
+        "TANG-M05": "",
+        "TANG-M06": ""
+      },
+      "reflections": {
+        "identity": "兼容测试：这是我自己的反思。",
+        "connection": "兼容测试：这是我自己的反思。",
+        "perspective": "兼容测试：这是我自己的反思。",
+        "culture": "兼容测试：这是我自己的反思。",
+        "change": "兼容测试：这是我自己的反思。",
+        "evidence": "兼容测试：这是我自己的反思。"
+      },
+      "notes": [],
+      "collected": [],
+      "completed": true
+    }
+  ],
+  "completed": false,
+  "settings": {
+    "language": "zh",
+    "level": "beginner",
+    "pinyin": true
+  }
+}
