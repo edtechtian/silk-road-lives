@@ -1,0 +1,10 @@
+/* Source checking is not teacher approval. Keep those two statuses separate. */
+(function (root) {
+  'use strict';
+  root.LivesContent = root.LivesContent || {};
+  root.LivesContent.sources = [
+    {id:'SRC-CORRIDOR', organization:'UNESCO World Heritage Centre', title:'Silk Roads: the Routes Network of Chang’an–Tianshan Corridor', url:'https://whc.unesco.org/en/list/1442/', relatedEras:['han','tang'], checkedOn:'2026-12-02', verificationStatus:'source-checked', teacherReviewStatus:'pending', locator:'Brief synthesis, paragraphs on raw materials, a string of different merchants, geography, water management, and ideas.', scope:{zh:'支持多条路线、接力贸易、地理限制、水源与文化交流。不能证明本游戏人物的具体经历。',en:'Supports route networks, relay trade, geography, water management and cultural exchange; not this fictional person’s experiences.'}},
+    {id:'SRC-SOGDIAN', organization:'UNESCO World Heritage Centre', title:'Silk Roads: Zarafshan-Karakum Corridor', url:'https://whc.unesco.org/en/list/1675/', relatedEras:['han','tang','yuan'], checkedOn:'2026-12-02', verificationStatus:'source-checked', teacherReviewStatus:'pending', locator:'Outstanding Universal Value → Brief synthesis: Sogdian merchants, 5th–8th centuries CE; goods from East and West.', scope:{zh:'支持粟特商人的贸易活动、5—8世纪的兴盛及中亚地理环境。',en:'Supports Sogdian trade, its flourishing in the 5th–8th centuries, and Central Asian geography.'}},
+    {id:'SRC-QUANZHOU', organization:'UNESCO World Heritage Centre', title:'Quanzhou: Emporium of the World in Song-Yuan China', url:'https://whc.unesco.org/en/list/1561/', relatedEras:['yuan'], checkedOn:'2026-12-02', verificationStatus:'source-checked', teacherReviewStatus:'pending', locator:'Description and Brief synthesis: Song–Yuan emporium, ceramic production, docks, hinterland and maritime connections.', scope:{zh:'支持宋元泉州的海上贸易、制瓷、码头及内陆联系。不证明虚构欧洲角色到过泉州。',en:'Supports Song–Yuan maritime trade, ceramics, docks and hinterland connections; not a fictional European’s arrival.'}}
+  ];
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,22 @@
+(function(root){
+  'use strict';
+  const C=root.LivesContent;
+  C.characters=[{
+    id:'TANG-MERCHANT-01',name:{zh:'阿岚',en:'Aran'},identity:{zh:'粟特商人',en:'A Sogdian merchant'},era:'tang',century:{zh:'公元8世纪',en:'8th century CE'},isFictional:true,playable:true,characterType:'merchant',origin:{zh:'撒马尔罕附近',en:'Near Samarkand'},location:'samarkand',direction:'multi-directional',historicalPerspective:'Central Asian',tradeNetwork:['Central Asia','Chinese western regions','West Asia'],storyFocus:['intermediaries','languages','community','cultural_exchange'],
+    background:{zh:'你在撒马尔罕附近长大，家中有人整理货物，有人熟悉邻近城镇的市场。你准备参加一段向东的商队旅程；你不需要走到中国，更不需要走遍整个网络。',en:'You grew up near Samarkand. Some relatives sort goods; others know nearby markets. You are preparing for one eastward leg with a caravan. You need not reach China or cross the whole network.'},
+    family:{zh:'姨母帮你整理织物，表兄留在市场照顾家人。当地居民、搬运者与向导也有各自的需要。',en:'Your aunt sorts textiles; your cousin stays to support the family. Residents, carriers and guides have needs of their own.'},
+    dailyLife:{zh:'检查织物、询问市场消息、与同伴商量出发时间。',en:'Inspect textiles, ask about markets and plan with companions.'},goal:{zh:'为家人找到可靠的交换伙伴，同时照顾同行者。',en:'Find dependable exchange partners while caring for your companions.'},skills:{zh:'熟悉织物，会用不止一种语言交流，也愿意向翻译求助。',en:'Knowledge of textiles, more than one language, and a willingness to ask interpreters.'},challenges:{zh:'时间、水源、语言理解和伙伴信任之间常有取舍。',en:'Time, water, mutual understanding and trust involve trade-offs.'},sourceIds:['SRC-SOGDIAN','SRC-CORRIDOR'],teacherReviewStatus:'pending',eventIds:['TANG-M01','TANG-M02','TANG-M03','TANG-M04','TANG-M05','TANG-M06']
+  }];
+  /* Research briefs, NOT playable historical reconstructions. No invented arrivals. */
+  const plans=[
+    ['HAN-CHINESE-01','han','林禾','Lin He','河西走廊商人','Hexi Corridor merchant','merchant','east-to-west','Chinese','中国河西走廊','China’s Hexi Corridor','通过邻近市场交换织物，不走完整个网络。','Exchange textiles through nearby markets; no journey across the whole network.',['SRC-CORRIDOR']],
+    ['HAN-ROMAN-01','han','马库斯','Marcus','罗马世界商人','Merchant in the Roman world','merchant','west-to-east','Mediterranean','罗马世界地中海地区','Roman Mediterranean','向中间商了解东方丝绸；不设定为亲自到达长安。','Ask intermediaries about eastern silk; no assumed arrival in Chang’an.',['SRC-CORRIDOR']],
+    ['TANG-BYZANTINE-01','tang','莱昂','Leon','拜占庭商人','Byzantine merchant','merchant','west-to-east','Mediterranean','东罗马（拜占庭）地中海地区','Eastern Roman (Byzantine) Mediterranean','关注地中海与西亚的交换；具体行程与商品仍待专门史料核实。','Explore Mediterranean–West Asian exchange; itinerary and goods need specific evidence.',['SRC-CORRIDOR']],
+    ['TANG-MUSICIAN-01','tang','月弦','Yuexian','龟兹音乐家','Musician in Kucha','artisan','multi-directional','Central Asian','龟兹','Kucha','通过音乐比较交流方式；演出和乐器细节待史料审核。','Compare exchange through music; performance and instrument details await review.',['SRC-CORRIDOR']],
+    ['TANG-RESIDENT-01','tang','安宁','Anning','敦煌居民','Dunhuang resident','community','multi-directional','Chinese','敦煌','Dunhuang','关注水源、社区与来访者的不同需要。','Explore water, community and visitors’ different needs.',['SRC-CORRIDOR']],
+    ['YUAN-MERCHANT-01','yuan','海青','Haiqing','泉州海商','Quanzhou maritime merchant','merchant','maritime','Chinese','泉州','Quanzhou','连接内陆制瓷与港口交换；航程待核实。','Connect ceramic production inland with port exchange; voyages need evidence.',['SRC-QUANZHOU']],
+    ['YUAN-VENETIAN-01','yuan','卢卡','Luca','威尼斯旅行商人','Venetian traveller-merchant','traveller','west-to-east','European','意大利威尼斯','Venice, Italy','研究前往亚洲的动机；不预设抵达中国，不借用马可·波罗身份。','Investigate reasons to travel toward Asia; no assumed arrival in China or borrowed Marco Polo identity.',['SRC-QUANZHOU']],
+    ['YUAN-RELIGIOUS-01','yuan','保罗','Paolo','欧洲宗教旅行者','European religious traveller','religious','west-to-east','European','欧洲','Europe','研究信仰与求知的旅行；宗派、行程和到达地点需补充专门史料。','Investigate journeys of faith and learning; affiliation, route and destinations need specific evidence.',['SRC-QUANZHOU']]
+  ];
+  plans.forEach(([id,era,zh,en,iz,ie,characterType,direction,historicalPerspective,oz,oe,gz,ge,sourceIds])=>C.characters.push({id,era,name:{zh,en},identity:{zh:iz,en:ie},isFictional:true,playable:false,characterType,direction,historicalPerspective,origin:{zh:oz,en:oe},goal:{zh:gz,en:ge},dailyLife:{zh:'研究提纲：尚未编写可试玩日常故事。',en:'Research brief: daily-life story is not authored yet.'},tradeNetwork:[],storyFocus:['perspective','intermediaries'],eventIds:[],sourceIds,teacherReviewStatus:'pending',verificationStatus:'research-needed'}));
+})(typeof window!=='undefined'?window:globalThis);
