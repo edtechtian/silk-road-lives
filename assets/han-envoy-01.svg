@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500">
+<defs><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="m18 4 14 14-14 14L4 18Z" fill="none" stroke="#d6c8a8" stroke-width=".7"/></pattern></defs>
+<path fill="#e6ddc5" d="M0 0h420v500H0z"/><path d="M38 500V206a172 172 0 0 1 344 0v294" fill="#d6c8ab"/><path d="M50 500V207a160 160 0 0 1 320 0v293" fill="url(#p)"/>
+<circle cx="208" cy="206" r="113" fill="#ead6ac" opacity=".6"/>
+<path d="M67 500q7-144 80-171l60-22 69 22q69 27 81 171Z" fill="#657477"/>
+<path d="m146 330 61-23 71 25-29 168h-76Z" fill="#9f6658"/>
+<path d="m172 305 37 15 31-16v37l-27 26-39-26Z" fill="#bc8a66"/>
+<path d="m140 334 67 39-30 47-42-66m145-21-67 40 28 48 47-66" fill="#e0bd81"/>
+<path d="m145 341 52 34-19 28-36-50m130-11-51 33 21 29 35-49" fill="none" stroke="#98744e" stroke-width="2"/>
+<path d="M154 185q-13-30-26 1l8 42 19 10m100-53q18-29 26 0l-8 43-18 10" fill="#c59570"/>
+<path d="M153 148q52-46 104 2l3 88q-9 65-51 69-44-4-58-69Z" fill="#d3a17a"/>
+<path d="M150 180q-18-34-1-69 17-36 66-35 57 3 64 57l-9 63-13-42-14-20-30 12-48 2Z" fill="#4d433e"/>
+<path d="M145 130q-19-13-12-33 16-22 64-25 55-1 76 23l4 24q-68-17-132 11Z" fill="#a48d6e"/>
+<path d="M133 106q65-22 143-1v17q-80-18-132 10Z" fill="#c9ad77"/>
+<path d="m166 188 20-3m42 1 18 3" stroke="#574539" stroke-width="4" stroke-linecap="round"/>
+<path d="M173 199h6m54 0h6" stroke="#493c34" stroke-width="3" stroke-linecap="round"/>
+<path d="m207 198-5 29 13 2" fill="none" stroke="#b58160" stroke-width="2"/>
+<path d="M151 235q8 70 58 76 48-11 52-77l-20 23-14-12-18 7-18-7-14 12Z" fill="#56453b"/>
+<path d="M194 259q15 9 30-1" stroke="#dab18b" stroke-width="2" fill="none"/>
+<path d="M176 420h68v80h-68" fill="#a25d46"/><path d="M176 422h68m-68 16h68m-66 18h65" stroke="#c98961" stroke-width="2"/>
+<path d="M69 500q10-83 37-88l48 24 12 64m192 0q-10-85-38-87l-47 24-12 63" fill="#334854"/>
+<path d="m140 442 27-10q10-20 28-14 15 4 14 17l-21 17-32 8Z" fill="#cb9872"/>
+<path d="m277 441-29-11q-9-18-26-13-16 4-13 18l19 16 33 10Z" fill="#d3a17a"/>
+<path d="m181 421 49 2 5-68-51-2Z" fill="#dec393"/><path d="m190 366 34 1m-34 9h27m-28 9h33m-33 9h28" stroke="#ab916b" stroke-width="1.2"/>
+<g transform="translate(333 433) scale(1.7)" stroke="#e8d6ac" stroke-width="1.2" fill="none"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></g></svg>
