@@ -63,3 +63,22 @@ portrait = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500">
 </svg>'''
 (ROOT / 'merchant.svg').write_text(portrait)
 print('Created two original SVG illustrations.')
+
+# Stylised character variants: schematic teaching portraits, not costume evidence.
+import json
+import subprocess
+character_data = subprocess.check_output(['node','-e',"require('./content/sources.js');require('./content/eras.js');require('./content/characters.js');process.stdout.write(JSON.stringify(globalThis.LivesContent.characters));"],cwd=ROOT.parent,text=True)
+palettes = [('#3c525d','#b3684e','#747a70'),('#536359','#9c7951','#b5a481'),('#55516b','#937562','#737b8b'),('#657477','#9f6658','#a48d6e'),('#65534b','#8a9b8c','#958b68')]
+for i, character in enumerate(json.loads(character_data)):
+    body, inner, hat = palettes[i % len(palettes)]
+    drawing = portrait.replace('#3c525d',body).replace('#b3684e',inner).replace('#747a70',hat)
+    if i % 3:
+        drawing = drawing.replace('<path d="M151 235q8 70 58 76 48-11 52-77l-20 23-14-12-18 7-18-7-14 12Z" fill="#56453b"/>','')
+        drawing = drawing.replace('<path d="M194 259q15 9 30-1" stroke="#dab18b"','<path d="M194 259q15 9 30-1" stroke="#9d624b"')
+    symbol = {'merchant':'M12 3v18M5 8h14M5 16h14','traveller':'m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z','religious':'M4 4q4-2 8 0 4-2 8 0v16q-4-2-8 0-4-2-8 0ZM12 4v16','artisan':'m5 21 14-16M14 4l6 6M4 19l2 2','community':'M3 12 12 3l9 9M6 10v11h12V10M10 21v-7h4v7'}[character['characterType']]
+    drawing=drawing.replace('</svg>',f'<g transform="translate(333 433) scale(1.7)" stroke="#e8d6ac" stroke-width="1.2" fill="none"><path d="{symbol}"/></g></svg>')
+    (ROOT/(character['id'].lower()+'.svg')).write_text(drawing)
+
+harbour='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#d4ddd0"/><stop offset="1" stop-color="#eddbb4"/></linearGradient><pattern id="w" width="95" height="30" patternUnits="userSpaceOnUse"><path d="M4 15q20-9 40 0t40 0" stroke="#e3e5c9" fill="none" opacity=".45"/></pattern></defs><path d="M0 0h1200v500H0Z" fill="url(#s)"/><circle cx="870" cy="100" r="55" fill="#f4e7bd"/><path d="m0 215 115-85 120 70 115-65 150 110 120-59 135 90 124-86 170 80 151-57v120H0Z" fill="#a5b2a0"/><path d="M0 292q280-65 485 5t715-19v222H0Z" fill="#7f9e9b"/><path d="M0 292q280-65 485 5t715-19v222H0Z" fill="url(#w)"/><path d="M0 232h290v38H0M0 262h130v112H0M80 350h300v25H80" fill="#b5a589"/><g fill="#cfbb93" stroke="#9e9076" stroke-width="2"><path d="M65 234V115h90v119M55 115h110l-15-18H70ZM195 235V154h86v81M184 154h108l-16-17h-75"/><path d="M96 235v-60h28v60" fill="#79796a"/></g><g transform="translate(500 335)"><path d="M-117 0h287l-42 55H-79Z" fill="#675f50"/><path d="M15 1v-244M70 0v-203" stroke="#625e51" stroke-width="6"/><path d="m12-229-102 170H12Zm64 38v142h99Z" fill="#ddc99d" stroke="#ac9971" stroke-width="3"/><path d="M-87-60h98M-65-96h76M-43-132h54M-20-168h31M76-50h100M76-85h76M76-120h52M76-155h26" stroke="#ac9971" stroke-width="2"/></g><g transform="translate(1020 267) scale(.57)"><path d="M-117 0h287l-42 55H-79Z" fill="#726b58"/><path d="M15 1v-244" stroke="#625e51" stroke-width="6"/><path d="m12-229-102 170H12Z" fill="#e3d6b3" stroke="#ac9971" stroke-width="3"/></g><g fill="#636659"><circle cx="315" cy="315" r="6"/><path d="m308 323-5 32h22l-8-32ZM307 352l-4 21m17-21 7 20" stroke="#636659" stroke-width="4"/><path d="M335 323h28v31h-28Z" fill="#c0a477"/></g></svg>'''
+(ROOT/'harbour.svg').write_text(harbour)
+print('Created 20 schematic character portraits and a maritime scene.')

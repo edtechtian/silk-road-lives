@@ -1,72 +1,52 @@
 # Silk Road Lives · 丝绸之路上的人
 
-**v0.1: a complete first-story prototype, with western/Mediterranean expansion briefs.** Grade 6 PYP inquiry into Perspective, Connection and Change. HTML, CSS and vanilla JavaScript, with no framework, installation, account, backend, external API or analytics.
+**v1.0 · Full content edition.** An independent Grade 6 PYP game about Perspective, Connection and Change. HTML, CSS and vanilla JavaScript; no framework, account, backend, external API or analytics.
 
-## Play
+Play: https://edtechtian.github.io/silk-road-lives/
 
-Double-click **Silk Road Lives.html**. This generated single file contains all code, styles and illustrations; it works without internet or a server. Keep it on a school device or USB drive.
+Repository: https://github.com/edtechtian/silk-road-lives
 
-Or open `index.html` with its sibling files and assets. For an optional local preview:
+## Play online or offline
 
-```sh
-python3 -m http.server 8017 --bind 127.0.0.1
-```
+Open the public link, or double-click **Silk Road Lives.html**. That single generated file includes every script, style and illustration. Gameplay needs no internet or server. Original source links require internet when opened. For a local preview, run `python3 -m http.server 8018 --bind 127.0.0.1` and visit `http://127.0.0.1:8018/`.
 
-Visit `http://127.0.0.1:8017`. Source links open external pages only when clicked and require internet. Loaded gameplay does not fetch external resources.
+## Included
 
-## This milestone
+- **20 playable fictional lives, 82 scenes:** six Han, seven Tang and seven Yuan characters. Each era includes merchant, traveller, religious learner/traveller, artisan and community perspectives. Western lives include Roman and Byzantine merchants, a Venetian traveller-merchant and a European friar. All have four scenes except Aran’s preserved six-scene story.
+- Distinct authored dilemmas and consequences, conditional partner choices and later callbacks. All **947 reachable complete paths** finish. Knowledge, Connections, Well-being and Influence are narrative indicators, not grades. No money score, leaderboard, timer or irreversible failure.
+- Period-specific bidirectional schematic maps and relay-trade inquiry. Links are regional connections, not exact itineraries or a claim that one person crossed Eurasia. European network participation does not imply every person reached China.
+- Four complete object traces: silk (Han/Tang corridor), glass (c.1st-century Red Sea–Indian Ocean context, ending in India), pepper (14th-century records) and ceramics (Yuan Quanzhou). These are possible teaching sequences, not proven biographies of shipments.
+- Chinese/English interface, **30 vocabulary cards**, explicitly authored tone-marked pinyin and Japanese glosses. Story sentence cards have pinyin and English/Japanese. Beginner shows short scenes and English sentence support; Developing uses full scenes and writing frames; Advanced adds analytical prompts. Pinyin can be hidden.
+- Editable scene notes, six own-written final reflections, vocabulary collection, evidence links and five-factor fishbone notes. Evidence notes require a source; research questions can retain uncertainty.
+- Compare three character perspectives, or **two/three actual played records** across eras, with choices, scene writing and reflections. Incomplete records display progress. Starting another life archives the earlier record.
+- TXT export, browser print/PDF, validated JSON backup/import, pause/resume and up to 20 archived lives. Twenty original schematic portraits plus caravan and harbour SVG landscapes.
 
-- One fully playable fictional Sogdian merchant, **TANG-MERCHANT-01**, 8th century CE: six scenes, 18 authored options (one conditionally available), meaningful trade-offs and later callbacks.
-- All 567 reachable choice paths lead to final reflection. No money, leaderboard, timer or irreversible failure. Knowledge, Connections, Well-being and Influence describe fiction; they do not grade students.
-- Han, Tang and Yuan selectors have independent period-specific map previews. Only the first Tang story starts gameplay. Other characters remain visibly labeled research briefs.
-- Western research briefs: Roman merchant, Byzantine merchant, Venetian traveller-merchant and European religious traveller. No fictional arrival in China is passed off as established history. The Roman role focuses on intermediaries. Specific evidence for western profiles is still needed.
-- A bidirectional schematic network and “Did every merchant travel the entire Silk Road?” inquiry. Not a map to scale, a fixed route or the protagonist’s itinerary. Baghdad appears only in the Tang/Yuan range; Tang includes the period after its foundation. Detailed western map links await specialist review.
-- Follow the Object: source-linked **Han-context silk** relay and **Yuan-context ceramics** production/transport/port chain. These are possible teaching paths, not proven biographies of individual objects. Glass and spices remain research briefs until object-specific evidence is supplied.
-- Chinese/English interface, 18 clickable Chinese vocabulary cards, explicit tone-marked pinyin and Japanese support; six sentence cards with full pinyin and English/Japanese. Beginner uses short scenarios and sentence support, Developing full scenarios and frames, Advanced full scenarios and analytical prompts. Pinyin toggle applies to visible cards and can be disabled.
-- Editable scene notes, six required student-written reflections, vocabulary collection, source-linked evidence, and five-category fishbone notes (finding, explanation, event, source, evidence/question type).
-- Three-column character-profile comparison across or within eras. Research profiles are distinguished from lived game experiences; this is not yet comparison of multiple fully playable characters.
-- TXT export, browser print/PDF, validated JSON backup/import, pause/resume and local archives.
+Allow about 20–25 minutes per life with discussion and reflection. Classroom duration and reading load have not been measured. Staying local also contributes to exchange.
 
-The 20–25 minute target includes partner discussion and writing. It has not been classroom-timed; fast clicking takes less time. Time and distances are compressed. The oasis is an unnamed imagined district, not a claimed archaeological location.
+## Historical evidence and teacher review
 
-## Teacher review gate
+Full content is playable, with factual records marked `teacherReviewStatus: 'pending'`. Checking a source page is not teacher approval. Names, families, dialogue, scenarios, choices and indicators are fictional. Sources support background or establish what an old text reports; they cannot authenticate a fictional conversation. Art is schematic, not costume or city reconstruction.
 
-This is a **local development preview for teacher playtesting, not an approved classroom release**. Every factual content record has `sourceIds` and `teacherReviewStatus: 'pending'`. Source pages were checked on 2026-12-02; that is not human teacher approval. Do not change review fields to approved without review.
+Nine sources include UNESCO descriptions of the Chang’an–Tianshan Corridor, Zarafshan–Karakum Corridor, Quanzhou and Mogao, and University of Washington-hosted texts concerning Xuanzang, Chinese accounts of Rome/Byzantium, the Periplus, Pegolotti and Marignolli. Records include scope, era compatibility, locator and check date. Old translations and travel narratives contain viewpoints, possible hearsay, errors and exaggeration; their claims are not accepted wholesale. See the in-game evidence page and `content/sources.js`.
 
-The in-game teacher page explains the limits. Fictional names, families, dialogue, decisions and numerical effects are labeled. Source summaries support background only; they cannot authenticate a fictional conversation. Original SVGs are schematic, not reconstructions. No historical quotations or simulated market prices are used.
+Teachers should review chronology, claims, translations/pinyin, age suitability and duration before classroom use. Approval fields remain pending until human review occurs.
 
-Before classroom release, a teacher should review the historical claims, chronology, translation/pinyin, age suitability and duration. Western profiles and map extensions need additional museum/university/institutional sources. The broader supplied plan is implemented in phases: the remaining stories are deliberately not generated before first-story playtesting.
+## Saving and compatibility
 
-Checked references:
+Storage key **`silk-road-lives.v1`** stays independent from Silk Road Adventure. Existing v0.1 Aran decisions, progress, writing, archives and object questions remain compatible. Imports replay valid choices to reconstruct indicators, flags and encounters; impossible branches are rejected before replacing current records. Writing is escaped when displayed.
 
-- UNESCO: https://whc.unesco.org/en/list/1442/ — networks, relay trade, landscapes, water and exchange.
-- UNESCO: https://whc.unesco.org/en/list/1675/ — Sogdian merchants and 5th–8th century flourishing.
-- UNESCO: https://whc.unesco.org/en/list/1561/ — Song–Yuan Quanzhou’s production/transport/marketing and maritime networks.
+Writing saves on input. Browser storage belongs to a profile and origin; export JSON for transfer across devices, browsers, local files and the public site. TXT is readable, not restorable. File-origin storage varies between browsers. If storage is blocked/full, the footer warns and play/export still work. Starting again retains the most recent 20 lives. Export important work before exceeding that limit. Reset and JSON replacement require an in-app confirmation. No automatic cross-device sync.
 
-## Saving and transfer
+## Edit, build and validate
 
-Storage key: **`silk-road-lives.v1`**, independent from Silk Road Adventure. Writing saves on input; a resolved choice survives reload. Save values are replayed from valid choices, so imports cannot invent impossible branches or numerical scores. Invalid imports do not overwrite the current record. A blocked/full store shows a persistent footer warning; play and exports continue.
-
-LocalStorage belongs to a browser profile and origin. Another browser, file path, HTTP origin, device or private window may have a different save. Export **JSON** for a restorable full backup, including archives. TXT is a readable journal, not an import format. Moving from file to localhost does not automatically transfer progress. File-origin storage varies by browser.
-
-Beginning a new journey retains the previous record in a local archive (up to the most recent 20; export important records). Reset requires a second in-app confirmation and clears only this game’s key. Imported JSON (file or pasted text) is previewed before replacing current records. Earlier story archives are readable; full backup preserves them. Cross-device auto-sync and accounts do not exist.
-
-## Edit, build and test
-
-Content is in `content/`: eras, characters, events, vocabulary, sources, learning and network. Logic is in `core.js`; UI is in `app.js`; styles and print layout are in `styles.css`. Do not edit the generated portable HTML as the source of truth.
+`content/` holds data. `events.js` preserves Aran’s six scenes; `stories.js` holds 19 other authored lives and shared structural helpers. Rules: `core.js`; UI: `app.js`; styling: `styles.css`. Edit sources and rebuild the portable file.
 
 ```sh
-python3 build_assets.py        # only if artwork source changes
+python3 build_assets.py
 python3 build_standalone.py
 node --test tests/*.test.cjs
 ```
 
-Python’s standard library and Node’s built-in test runner are sufficient. Tests exhaustively explore every reachable choice path and round-trip saves at each story/consequence/complete phase, reject invalid branches, enforce era/source references and validate explicitly authored translations/pinyin. They do not assess a teacher’s historical approval or a student’s reasoning.
+Python standard library and Node’s built-in runner suffice. Eighteen tests cover all 947 paths, save phases, all-era archives, a previous-release regression fixture, invalid branches, storage errors, content/source/era consistency, translations/pinyin, artwork and network-free portable boot. They do not certify historical interpretation or learning outcomes. See `docs/ARCHITECTURE.md` and `docs/QA.md`.
 
-See `docs/ARCHITECTURE.md` and `docs/QA.md` for phase boundaries, verification and remaining work.
-
-## GitHub Pages preparation
-
-This project has its own public repository: https://github.com/edtechtian/silk-road-lives . The first-playable development preview is prepared for https://edtechtian.github.io/silk-road-lives/ . Publishing the preview does not constitute teacher approval for classroom use. **Do not deploy to or modify silk-road-adventure.** GitHub Pages uses Deploy from branch → main → root folder. The entrypoint is `index.html`; `.nojekyll` disables Jekyll processing. All asset references are relative, suitable for `/silk-road-lives/`.
-
-Do not publish local student backups or classroom writing. Suggested student outcome: use their own five-factor notes, sources and comparison to build “我在丝绸之路上的一天 / A Day in My Life on the Silk Roads”; this prototype exports the journal, not an automatically authored PPT.
+GitHub Pages uses main/root and `.nojekyll`; references are relative. **Keep Silk Road Adventure’s repository, files and storage separate.** Do not publish student backups or writing. Students can use their journal, notes and comparison to make their own “A Day in My Life on the Silk Roads” presentation.
